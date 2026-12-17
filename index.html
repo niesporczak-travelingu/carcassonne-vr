@@ -941,6 +941,7 @@ function drawTileArt(ctx, typeId, size){
   ctx.strokeRect(ctx.lineWidth / 2, ctx.lineWidth / 2,
                  size - ctx.lineWidth, size - ctx.lineWidth);
 }
+var tileTextureCache = {};
 function tileTexture(typeId){
   if (tileTextureCache[typeId]) return tileTextureCache[typeId];
   var c = document.createElement('canvas'); c.width = c.height = 512;
